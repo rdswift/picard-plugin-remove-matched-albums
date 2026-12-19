@@ -1,5 +1,5 @@
 "manifest.description" = "This plugin allows the user to remove completely matched and saved albums from the album pane."
-"manifest.long_description" = "This plugin allows the user to remove completely matched and saved albums from the album pane. It provides an action under the \"Plugin Tools\" section of Picard's manu menu.\n\nThe plugin is based on the Picard v2 \"Remove Perfect Albums\" plugin by ichneumon and hrglgrmpf, and has been converted for use with Picard v3 by Bob Swift."
+"manifest.long_description" = "This plugin allows the user to remove completely matched and saved albums from the album pane. It provides an action under the \"Plugin Tools\" section of Picard's manu menu.\n\nThe plugin is based on the Picard v2 \"Remove Perfect Albums\" plugin by ichneumon and hrglgrmpf, and has been converted for use with Picard v3 by Bob Swift.\n\n<!--\nTranslators, please add a line after this comment to credit your translation such as:\n\n*Translated by {your name}*\n-->\n"
 "manifest.name" = "Remove Matched Albums"
 
 "ui.action.remove_albums.title" = "Remove matched albums"
